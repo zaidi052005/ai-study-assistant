@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Optional: global theme variables */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* Optional: dark mode variables */
+.dark {
+  --background: #0d0d0d;
+  --foreground: #f5f5f5;
+}
+
+/* Global body styling */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Optional: keep this if you want smooth scrolling everywhere */
+html {
+  scroll-behavior: smooth;
+}
